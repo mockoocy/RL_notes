@@ -1,0 +1,11 @@
+[project]
+name = "cheetah"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "gymnasium[mujoco]>=1.1.1",
+    "optuna>=4.3.0",
+    "stable-baselines3>=2.6.0",
+]
