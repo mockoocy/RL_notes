@@ -1,0 +1,16 @@
+[project]
+name = "coffee"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "altair[all]>=6.0.0",
+    "polars>=1.35.2",
+    "seaborn[all]>=0.13.2",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.1.0",
+]
